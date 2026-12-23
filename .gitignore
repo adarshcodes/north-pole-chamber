@@ -1,0 +1,7 @@
+qa/
+.taste-skill/
+*.pdf
+*.zip
+*.jpg
+proposal/
+*.py

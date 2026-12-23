@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>North Pole Community Chamber of Commerce | Alaska</title>
+<meta name="robots" content="noindex"><meta name="theme-color" content="#09283d"><meta name="description" content="Browse North Pole businesses, community events and Chamber membership in Interior Alaska. Independent concept.">
+<link rel="stylesheet" href="style.css"><script defer src="assets/pdf.js"></script><script defer src="site.js"></script><script defer src="staff.js"></script></head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="emblem" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" stroke-width="1.8"/><path d="M3 37 16 25 24 33 36 21 60 43M8 43 17 36 21 40 36 27 55 49M13 49Q29 42 49 55M19 54Q30 51 41 58" stroke-width="2"/><path d="m28 6 1.7 7.3L37 15l-7.3 1.7L28 24l-1.7-7.3L19 15l7.3-1.7Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3.5"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M16 4q6 3 0 6m2 4q4 2 4 7"/></symbol>
+<symbol id="shop" viewBox="0 0 24 24"><path d="M3 10v11h18V10M2 8l2-5h16l2 5a2.5 2.5 0 0 1-5 1 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5-1ZM6 21v-7h5v7m3-7h4v3h-4z"/></symbol>
+<symbol id="date" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 11h18M8 15h1m3 0h1m3 0h1m-9 3h1m3 0h1"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3Zm7-3v15m6-12v15"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5ZM14 2v6h5m-10 4h6m-6 4h5"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 0 2 9 7-6-6 7 9 2-9 2 6 7-7-6-2 9-2-9-7 6 6-7-9-2 9-2-6-7 7 6Z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+</defs></svg>
+<div id="public">
+<a href="#directory" class="skip">Skip to directory</a>
+<header><a class="brand" href="#home"><svg><use href="#emblem"/></svg><span>North Pole<small>Chamber of Commerce</small></span></a>
+<nav id="nav"><a href="#directory">Directory</a><a href="#events">Events</a><a href="#visit">Visit North Pole</a><a href="#about">About</a></nav>
+<a class="portal" href="#admin"><svg><use href="#grid"/></svg>Staff portal</a>
+<button class="btn join" data-act="join">Join the Chamber <svg><use href="#arrow"/></svg></button>
+<button id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button></header>
+<main>
+<section id="home">
+<div class="scenery"><img src="assets/winter.webp" alt="" fetchpriority="high"><img src="assets/summer.webp" alt="" decoding="async"></div><canvas id="snow" aria-hidden="true"></canvas>
+<div class="intro"><div class="kicker"><svg><use href="#star"/></svg> Community Chamber of Commerce</div>
+<h1>North Pole,<br>Alaska</h1>
+<p>Connecting local businesses, neighbors and visitors in the heart of Interior Alaska since 1986.</p>
+<div class="actions"><a class="btn" href="#directory">Explore directory <svg><use href="#arrow"/></svg></a><a class="btn outline" href="#events"><svg><use href="#date"/></svg>Upcoming events</a></div></div>
+<div class="heroBottom"><div class="time"><svg><use href="#clock"/></svg><span id="clocktime"></span><span class="divider"></span> North Pole, AK</div>
+<div class="season"><span aria-live="polite" id="seasonLabel">Winter</span><button id="winter" aria-label="Winter scene" aria-pressed="true"></button><button id="summer" aria-label="Summer scene" aria-pressed="false"></button><button id="pause" aria-label="Pause snow">Ⅱ</button></div></div>
+</section>
+<div class="shortcuts"><a href="#directory"><svg><use href="#shop"/></svg>Business directory</a><a href="#members"><svg><use href="#people"/></svg>Membership</a><a href="#visit"><svg><use href="#map"/></svg>Visitor guide</a><button data-act="project"><svg><use href="#file"/></svg>Project application</button></div>
+<section id="events" class="block split"><div><div class="label">Around town</div><h2>Community events</h2><p>All times are local to Alaska. This preview uses sample dates.</p><div class="actions"><button data-act="calendar" class="btn dark">View calendar <svg><use href="#date"/></svg></button><button class="link" data-act="suggest">Submit an event</button></div></div><div id="eventRows"></div></section>
+<section id="directory" class="block blue"><div class="label">Chamber members</div><h2>Find a local business</h2>
+<div class="tools"><input id="find" type="search" aria-label="Search businesses" placeholder="Search by business or service"><select id="categoryFilter" aria-label="Category"></select></div><div id="businesses"></div></section>
+<section id="visit"><img src="assets/summer.webp" alt="" loading="lazy"><div><div class="label">Visitor guide</div><h2>Beyond winter</h2><p>Start at Santa Claus Lane, meet the makers in our directory, or spend a long summer evening by Chena Lake.</p><div class="actions"><button class="btn" data-act="guide">Plan a visit <svg><use href="#arrow"/></svg></button></div></div></section>
+<section id="members" class="block split"><div><div class="label">Membership</div><h2>Join the Chamber</h2></div><div><p>Help neighbors find your business. Meet other members at the monthly luncheon and share events with the community.</p><div class="actions"><button class="btn dark" data-act="join">Apply for membership</button><a class="link" target="_blank" rel="noopener" href="https://www.zeffy.com/en-US/ticketing/north-pole-community-chamber-of-commerces-memberships">Renew on Zeffy ↗</a></div></div></section>
+<section class="block blue split" id="welcome"><div><div class="label">Welcome Center</div><h2>Start online.<br>Sign in person.</h2></div><div><p>Try the Chamber’s proposed project application. Keep your reference number so staff can find your form when you come in to sign.</p><div class="actions"><button class="btn dark" data-act="project">Start sample application</button><a class="link" href="#admin/applications">Staff dashboard</a></div></div></section>
+<section class="block split" id="news"><div><div class="label">Chamber news</div><h2>On the noticeboard</h2></div><div id="newsRows"></div></section>
+<section id="about" class="block split"><div><div class="label">About the Chamber</div><h2>Serving North Pole<br>since 1986</h2></div><div><p>Our members work across North Pole, Salcha, Moose Creek and Eielson Air Force Base. The board and members meet on the second Thursday of each month at Mt. McKinley Bank.</p><div class="actions"><a class="link" href="https://northpolechamber.us/about/">Board of directors ↗</a><a class="link" href="https://northpolechamber.us/welcome-center/19549-2/">Welcome Center donors ↗</a></div></div></section>
+</main>
+<footer><div id="footbrand"></div><div>441 N Santa Claus Lane<br>North Pole, AK 99705</div><div><a href="tel:+19079872665">907-987-2665</a><br><a href="mailto:welcome@northpolechamber.us">welcome@northpolechamber.us</a></div><div><a href="#admin">Staff portal →</a><br><a href="https://www.facebook.com/NorthPoleChamber">Facebook ↗</a></div><small>Independent design preview · Illustrative seasonal scenes · Sample records stay in this browser. Please use fictional information only.</small></footer></div>
+<div id="admin" hidden></div>
+<dialog id="modal" aria-labelledby="dialogTitle"><button data-act="close" class="close" aria-label="Close">×</button><div id="inside"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
